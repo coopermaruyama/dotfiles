@@ -6,6 +6,7 @@ brew 'awscli'
 brew "mackup" # backup/restore osx settings
 brew 'nvm'
 brew "aircrack-ng"
+tap "peak/tap"
 brew "peak/tap/s5cmd" # super fast S3 CLI
 
 # Mac OS Applications
@@ -24,6 +25,8 @@ brew 'golang'
 cask "1password"
 cask "1password-cli"
 cask "maccy" # Clipboard history
-cask "karabiner-elements"
 cask "figma"
 cask "notion"
+
+# Asks for sudo
+cask "karabiner-elements"
