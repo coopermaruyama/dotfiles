@@ -1,0 +1,23 @@
+
+# Function to create a 1Password document in the dev vault
+op_create_doc() {
+    if [[ $# -ne 2 ]]; then
+        echo "Usage: op_create_doc <file> <name>"
+        echo "Example: op_create_doc 'file.txt' 'doc-name'"
+        return 1
+    fi
+    
+    op document create "$1" --vault dev --title "$2"
+}
+
+
+# Function to edit a 1Password document in the dev vault
+op_edit_doc() {
+    if [[ $# -ne 2 ]]; then
+        echo "Usage: op_edit_doc <name> <file>"
+        echo "Example: op_edit_doc 'doc-name' 'file.txt'"
+        return 1
+    fi
+    
+    op document edit "$1" --vault dev "$2"
+}
